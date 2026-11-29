@@ -45,8 +45,5 @@ make clean
 
 Expected: `DUTY_CYCLE` goes 5 -> 6 -> 7 -> 8 -> 7 -> 6 -> 5 and the run ends with `ALL TESTS PASSED`.
 
-## Running on an FPGA
-
-Instantiate `PWM_Generator_Verilog` with the default `DEBOUNCE_COUNT`, assign `clk`, the two buttons and `PWM_OUT` in your constraints file.
 
 

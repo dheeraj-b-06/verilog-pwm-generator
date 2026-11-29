@@ -49,6 +49,4 @@ Expected: `DUTY_CYCLE` goes 5 -> 6 -> 7 -> 8 -> 7 -> 6 -> 5 and the run ends wit
 
 Instantiate `PWM_Generator_Verilog` with the default `DEBOUNCE_COUNT`, assign `clk`, the two buttons and `PWM_OUT` in your constraints file.
 
-## Credits
 
-Based on the PWM generator project from [fpga4student.com](https://www.fpga4student.com). Refactored with a parameterised debounce count, a self-checking testbench, a Makefile and CI.
